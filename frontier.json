@@ -1,0 +1,12 @@
+{
+  "slug": "tulsa-audit",
+  "nodeId": "tulsa-audit",
+  "title": "Tulsa spending audit",
+  "shortLabel": "Tulsa audit",
+  "question": "Where does Tulsa's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-tulsa-audit",
+  "benchmarkToolsSha": null
+}
